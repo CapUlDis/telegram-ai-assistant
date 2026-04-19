@@ -2,8 +2,8 @@
 __pycache__/
 *.pyc
 .ruff_cache/
-data/
-vault/
+/data/
+/vault/
 .venv/
 build/
 *.egg-info/
